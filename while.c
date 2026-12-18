@@ -1,13 +1,11 @@
 #include <stdio.h>
 
 int main (){
-int countdown = 3;
-while (countdown > 0)
+int i = 0;
+while (i < 5)
 {
-printf ("%d\n", countdown);
-countdown--;
+printf ("%d\n", i);
+i==;
 }
-printf ("go\n");
-
 return 0;
 }
