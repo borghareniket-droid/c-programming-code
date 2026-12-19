@@ -5,7 +5,7 @@ int main() {
 do  
   {
     printf("%d\n", i);
-    i++;
+    i--;
   }
 while (i<5);
   return 0;
