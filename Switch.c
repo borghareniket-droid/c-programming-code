@@ -28,7 +28,7 @@ printf ("july");
 break;
 case 8:
 printf ("augest");
-
+break;
 case 9:
 printf ("september");
 break;
